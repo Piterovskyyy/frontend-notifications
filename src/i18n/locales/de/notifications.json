@@ -1,0 +1,41 @@
+{
+  "title": "Benachrichtigungen",
+  "tabs": {
+    "all": "Alle Benachrichtigungen",
+    "unread": "Ungelesene"
+  },
+  "actions": {
+    "markAllRead": "Alle als gelesen markieren",
+    "settings": "Benachrichtigungseinstellungen",
+    "undo": "Rückgängig"
+  },
+  "toast": {
+    "justNow": "Gerade eben",
+    "markedAllRead": "Alle Benachrichtigungen als gelesen markiert"
+  },
+  "empty": {
+    "all": "Noch keine Benachrichtigungen",
+    "unread": "Alles erledigt"
+  },
+  "item": {
+    "joinedTeam": "<b>{{actor}}</b> ist deinem Team beigetreten.",
+    "requestedReview": "<b>{{actor}}</b> von <b>{{company}}</b> hat eine Bewertung angefragt",
+    "cancelledReview": "<b>{{actor}}</b> von <b>{{company}}</b> hat die Bewertungsanfrage zurückgezogen",
+    "mentionedInComment": "<b>{{actor}}</b> hat dich in einem Kommentar erwähnt.",
+    "reviewApproved": "<b>{{actor}}</b> von <b>{{company}}</b> hat deine Bewertung genehmigt",
+    "taskAssigned": "<b>{{actor}}</b> hat dir die Aufgabe <b>{{task}}</b> zugewiesen"
+  },
+  "list": {
+    "loadingMore": "Mehr werden geladen…",
+    "endReached": "Das ist alles",
+    "errorTitle": "Benachrichtigungen konnten nicht geladen werden",
+    "retry": "Erneut versuchen"
+  },
+  "a11y": {
+    "openLabel": "Benachrichtigungen öffnen",
+    "closeLabel": "Benachrichtigungen schließen",
+    "panelLabel": "Benachrichtigungen",
+    "unreadStatus_one": "{{count}} ungelesene Benachrichtigung",
+    "unreadStatus_other": "{{count}} ungelesene Benachrichtigungen"
+  }
+}

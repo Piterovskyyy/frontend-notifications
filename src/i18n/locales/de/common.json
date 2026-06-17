@@ -1,0 +1,13 @@
+{
+  "theme": {
+    "toLight": "Zum hellen Design wechseln",
+    "toDark": "Zum dunklen Design wechseln"
+  },
+  "language": {
+    "label": "Sprache ändern"
+  },
+  "sound": {
+    "mute": "Benachrichtigungston ausschalten",
+    "unmute": "Benachrichtigungston einschalten"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "theme": {
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "language": {
+    "label": "Change language"
+  },
+  "sound": {
+    "mute": "Mute notification sound",
+    "unmute": "Unmute notification sound"
+  }
+}

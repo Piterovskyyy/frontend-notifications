@@ -1,0 +1,3 @@
+export const NOTIFICATIONS_PAGE_SIZE = 7;
+
+export const RELATIVE_TIME_TICK_MS = 60_000;

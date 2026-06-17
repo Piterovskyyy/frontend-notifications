@@ -1,0 +1,12 @@
+.root {
+  position: relative;
+  display: inline-flex;
+}
+
+.badge {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  pointer-events: none;
+  box-shadow: 0 0 0 2px var(--c-surface);
+}

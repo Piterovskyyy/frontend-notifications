@@ -1,0 +1,47 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.leadingIcon {
+  position: absolute;
+  left: 9px;
+  width: 16px;
+  height: 16px;
+  color: var(--c-text-secondary);
+  pointer-events: none;
+}
+
+.chevron {
+  position: absolute;
+  right: 8px;
+  width: 15px;
+  height: 15px;
+  color: var(--c-text-secondary);
+  pointer-events: none;
+}
+
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--c-text);
+  background: var(--c-row-hover);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 7px 28px 7px 31px;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.select:hover {
+  border-color: var(--c-border-strong);
+}
+
+.select:focus-visible {
+  outline: 2px solid var(--c-link);
+  outline-offset: 1px;
+}

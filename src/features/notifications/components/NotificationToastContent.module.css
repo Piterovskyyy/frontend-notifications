@@ -1,0 +1,27 @@
+.body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.message {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--c-text);
+}
+
+.message strong {
+  font-weight: 700;
+}
+
+.time {
+  font-size: 11.5px;
+  color: var(--c-text-secondary);
+}

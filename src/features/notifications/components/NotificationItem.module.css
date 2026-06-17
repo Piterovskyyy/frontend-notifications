@@ -1,0 +1,76 @@
+.row {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  padding: 8px 16px 64px;
+  border: none;
+  border-radius: 4px;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+  animation: row-enter 220ms ease-out both;
+}
+
+@keyframes row-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row {
+    animation: none;
+  }
+}
+
+.row:hover {
+  background: var(--c-row-hover);
+}
+
+.unread {
+  background: var(--c-row-unread-bg);
+}
+
+.unread:hover {
+  background: var(--c-row-unread-hover);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+  padding-right: 18px;
+}
+
+.message {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--c-text);
+}
+
+.message strong {
+  font-weight: 700;
+}
+
+.time {
+  font-size: 12.5px;
+  color: var(--c-text-secondary);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--c-unread-dot);
+}

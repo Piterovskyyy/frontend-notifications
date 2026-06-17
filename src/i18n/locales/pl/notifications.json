@@ -1,0 +1,43 @@
+{
+  "title": "Powiadomienia",
+  "tabs": {
+    "all": "Wszystkie powiadomienia",
+    "unread": "Nieprzeczytane"
+  },
+  "actions": {
+    "markAllRead": "Oznacz wszystkie jako przeczytane",
+    "settings": "Ustawienia powiadomień",
+    "undo": "Cofnij"
+  },
+  "toast": {
+    "justNow": "Przed chwilą",
+    "markedAllRead": "Oznaczono wszystkie jako przeczytane"
+  },
+  "empty": {
+    "all": "Brak powiadomień",
+    "unread": "Wszystko przeczytane"
+  },
+  "item": {
+    "joinedTeam": "<b>{{actor}}</b> dołączył(a) do Twojego zespołu.",
+    "requestedReview": "<b>{{actor}}</b> z <b>{{company}}</b> poprosił(a) o recenzję",
+    "cancelledReview": "<b>{{actor}}</b> z <b>{{company}}</b> anulował(a) prośbę o recenzję",
+    "mentionedInComment": "<b>{{actor}}</b> wspomniał(a) o Tobie w komentarzu.",
+    "reviewApproved": "<b>{{actor}}</b> z <b>{{company}}</b> zatwierdził(a) Twoją recenzję",
+    "taskAssigned": "<b>{{actor}}</b> przypisał(a) Ci zadanie <b>{{task}}</b>"
+  },
+  "list": {
+    "loadingMore": "Wczytywanie…",
+    "endReached": "To wszystko",
+    "errorTitle": "Nie udało się wczytać powiadomień",
+    "retry": "Spróbuj ponownie"
+  },
+  "a11y": {
+    "openLabel": "Otwórz powiadomienia",
+    "closeLabel": "Zamknij powiadomienia",
+    "panelLabel": "Powiadomienia",
+    "unreadStatus_one": "{{count}} nieprzeczytane powiadomienie",
+    "unreadStatus_few": "{{count}} nieprzeczytane powiadomienia",
+    "unreadStatus_many": "{{count}} nieprzeczytanych powiadomień",
+    "unreadStatus_other": "{{count}} nieprzeczytanych powiadomień"
+  }
+}

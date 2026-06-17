@@ -1,0 +1,13 @@
+{
+  "theme": {
+    "toLight": "Przełącz na jasny motyw",
+    "toDark": "Przełącz na ciemny motyw"
+  },
+  "language": {
+    "label": "Zmień język"
+  },
+  "sound": {
+    "mute": "Wycisz dźwięk powiadomień",
+    "unmute": "Włącz dźwięk powiadomień"
+  }
+}

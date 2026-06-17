@@ -1,0 +1,41 @@
+{
+  "title": "Notifications",
+  "tabs": {
+    "all": "All Notifications",
+    "unread": "Unread Notifications"
+  },
+  "actions": {
+    "markAllRead": "Mark all as read",
+    "settings": "Notification settings",
+    "undo": "Undo"
+  },
+  "toast": {
+    "justNow": "Just now",
+    "markedAllRead": "All notifications marked as read"
+  },
+  "empty": {
+    "all": "No notifications yet",
+    "unread": "You're all caught up"
+  },
+  "item": {
+    "joinedTeam": "<b>{{actor}}</b> joined your team.",
+    "requestedReview": "<b>{{actor}}</b> from <b>{{company}}</b> has requested a review",
+    "cancelledReview": "<b>{{actor}}</b> from <b>{{company}}</b> has cancelled their review request",
+    "mentionedInComment": "<b>{{actor}}</b> mentioned you in a comment.",
+    "reviewApproved": "<b>{{actor}}</b> from <b>{{company}}</b> approved your review",
+    "taskAssigned": "<b>{{actor}}</b> assigned you to <b>{{task}}</b>"
+  },
+  "list": {
+    "loadingMore": "Loading more…",
+    "endReached": "You're all caught up",
+    "errorTitle": "Couldn't load notifications",
+    "retry": "Try again"
+  },
+  "a11y": {
+    "openLabel": "Open notifications",
+    "closeLabel": "Close notifications",
+    "panelLabel": "Notifications",
+    "unreadStatus_one": "{{count}} unread notification",
+    "unreadStatus_other": "{{count}} unread notifications"
+  }
+}

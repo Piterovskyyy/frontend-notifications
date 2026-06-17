@@ -1,0 +1,67 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.avatar,
+.lineWide,
+.lineNarrow {
+  background: linear-gradient(
+    90deg,
+    var(--c-skeleton-base) 25%,
+    var(--c-skeleton-highlight) 37%,
+    var(--c-skeleton-base) 63%
+  );
+  background-size: 400% 100%;
+  animation: skeleton-shimmer 1.4s ease infinite;
+  border-radius: 6px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.lineWide {
+  height: 10px;
+  width: 78%;
+}
+
+.lineNarrow {
+  height: 9px;
+  width: 38%;
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar,
+  .lineWide,
+  .lineNarrow {
+    animation: none;
+  }
+}
